@@ -6,8 +6,8 @@ Built with React Native and Expo, **without a UI library**: every screen is writ
 
 **Live demo (web):** [pocket.lautaromoreyra.dev](https://pocket.lautaromoreyra.dev) · Backend: [pocket-api](https://github.com/lautaromoreyraa/pocket-api)
 
-![React Native](https://img.shields.io/badge/React_Native-0.86-61DAFB?logo=react&logoColor=black)
-![Expo](https://img.shields.io/badge/Expo-SDK_57-000020?logo=expo&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-0.88-61DAFB?logo=react&logoColor=black)
+![Expo](https://img.shields.io/badge/Expo-SDK_58-000020?logo=expo&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-6-3178C6?logo=typescript&logoColor=white)
 
 ## Screens
@@ -59,12 +59,12 @@ src/
 
 ## Getting started
 
-**Prerequisites:** Node 20+ and the [Expo Go](https://expo.dev/go) app or an emulator. The backend must be running (see [pocket-api](https://github.com/lautaromoreyraa/pocket-api)).
+**Prerequisites:** Node 20+, pnpm (the version pinned in `packageManager`) and the [Expo Go](https://expo.dev/go) app or an emulator. The backend must be running (see [pocket-api](https://github.com/lautaromoreyraa/pocket-api)).
 
 ```bash
-npm install
-EXPO_PUBLIC_API_URL=http://<your-ip>:8080 npx expo start   # scan the QR code with Expo Go
-npx expo start --web                                      # or run it in the browser
+pnpm install
+EXPO_PUBLIC_API_URL=http://<your-ip>:8080 pnpm exec expo start   # scan the QR code with Expo Go
+pnpm exec expo start --web                                      # or run it in the browser
 ```
 
 Setting `USE_MOCKS` to `true` in `src/api/config.ts` runs the whole app against local sample data, without a backend.
@@ -73,4 +73,4 @@ Local notifications need a [development build](https://docs.expo.dev/develop/dev
 
 ## Deployment
 
-The web demo is a static export (`npx expo export --platform web`) uploaded to Vercel. The production API URL lives in the versioned `.env.production`, which Expo loads on export and inlines as `EXPO_PUBLIC_API_URL`; development keeps the fallback in `src/api/config.ts`.
+The web demo is a static export (`pnpm exec expo export --platform web`) uploaded to Vercel. The production API URL lives in the versioned `.env.production`, which Expo loads on export and inlines as `EXPO_PUBLIC_API_URL`; development keeps the fallback in `src/api/config.ts`.
