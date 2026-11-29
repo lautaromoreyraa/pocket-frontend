@@ -6,8 +6,8 @@ Built with React Native and Expo, **without a UI library**: every screen is writ
 
 **Live demo (web):** [pocket.lautaromoreyra.dev](https://pocket.lautaromoreyra.dev) · Backend: [pocket-api](https://github.com/lautaromoreyraa/pocket-api)
 
-![React Native](https://img.shields.io/badge/React_Native-0.86-61DAFB?logo=react&logoColor=black)
-![Expo](https://img.shields.io/badge/Expo-SDK_57-000020?logo=expo&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-0.88-61DAFB?logo=react&logoColor=black)
+![Expo](https://img.shields.io/badge/Expo-SDK_58-000020?logo=expo&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-6-3178C6?logo=typescript&logoColor=white)
 
 ## Screens
